@@ -33,7 +33,7 @@ Strange, but this is what happens. Almost as if the developer can opt to stay on
 | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | ![image-20251123220647169](./assets/image-20251123220647169.png) | ![image-20251123220810806](./assets/image-20251123220810806.png) |
 
-![image-20251123221038270](./assets/image-20251123221038270.png)
+<img src="./assets/image-20251123221038270.png" alt="image-20251123221038270" style="zoom: 67%;" />
 
 > Until Swift 2, there was only 1 language version, 1 compiler bersion, and 1 runtime version. These multiple modes of support started happening from from Swift 3 and became really apparent with  Xcode 26 (i.e. 2026).
 
